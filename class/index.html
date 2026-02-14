@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Login / Signup Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Responsive login/signup with auto-start quiz after login">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="tabs">
+                <button id="tab-login" class="tab active" type="button">Login</button>
+                <button id="tab-signup" class="tab" type="button">Sign Up</button>
+            </div>
+
+            <div id="forms">
+                <form id="login-form" class="form">
+                    <h2>Welcome Back</h2>
+                    <div class="field">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="field">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn">Login</button>
+                    <div class="hint">Don't have an account? <a href="#" id="to-signup">Create one</a></div>
+                </form>
+
+                <form id="signup-form" class="form hidden">
+                    <h2>Create Account</h2>
+                    <div class="field">
+                        <label for="signup-name">Name</label>
+                        <input type="text" id="signup-name" required>
+                    </div>
+                    <div class="field">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" required>
+                    </div>
+                    <div class="field">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" required>
+                    </div>
+                    <div class="field">
+                        <label for="signup-confirm">Confirm Password</label>
+                        <input type="password" id="signup-confirm" required>
+                    </div>
+                    <button type="submit" class="btn">Sign Up</button>
+                    <div class="hint">Already have an account? <a href="#" id="to-login">Login</a></div>
+                </form>
+            </div>
+
+            <div id="message" class="message" aria-live="polite"></div>
+        </div>
+
+        <div id="dashboard" class="dashboard hidden">
+            <div id="user-info">
+                <h2 id="user-heading">Logged In</h2>
+                <p id="welcome"></p>
+                <button id="logout" class="btn secondary" type="button">Logout</button>
+            </div>
+
+            <div id="quiz-area" class="quiz-card hidden">
+                <h3 id="quiz-title">CSS Quiz</h3>
+                <div id="progress"><div id="bar"></div></div>
+                <div id="question">Question will appear here</div>
+
+                <div class="options">
+                    <button class="option" data-index="0" type="button"></button>
+                    <button class="option" data-index="1" type="button"></button>
+                    <button class="option" data-index="2" type="button"></button>
+                    <button class="option" data-index="3" type="button"></button>
+                </div>
+
+                <button id="next-btn" class="btn" type="button">Next -></button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
